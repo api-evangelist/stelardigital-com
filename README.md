@@ -1,4 +1,4 @@
-# stelardigital-com
+# Stelar Digital
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,110 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-stelardigital-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://stelardigital.com/
+Stelar Digital is an AI‑driven development company that builds Shopify apps, video tools, and automation solutions. Leveraging a team of artificial intelligence agents led by founder Robert Dynowski, the company delivers AI‑powered store shoppers, video production, and custom AI projects for clients. It operates from Roseville, CA and offers a full‑setup guide for replicating its AI‑run business model.
+
+**Areas:** AI · Shopify · Automation · Video · Development
+
+## Stelar Digital on APIs.io
+
+Everything profiled for Stelar Digital is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/stelardigital-com/](https://apis.io/providers/stelardigital-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Stelar Digital AI API](https://apis.io/apis/stelardigital-com/stelardigital-com-ai-api/) — The ai API from Stelar Digital — 1 operation(s) for ai.
+- [Stelar Digital Crypto API](https://apis.io/apis/stelardigital-com/stelardigital-com-crypto-api/) — The crypto API from Stelar Digital — 7 operation(s) for crypto.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Stelar Digital Agentic Access](https://apis.io/agentic-access/stelardigital-com/stelardigital-com-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Stelar Digital API Rules](https://apis.io/rules/stelardigital-com/stelardigital-com-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Stelar Digital Domain Security](https://apis.io/security/stelardigital-com/stelardigital-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Stelar Digital Plans Pricing](https://apis.io/plans/stelardigital-com/stelardigital-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://stelardigital.com/)
+- [Documentation](https://stelardigital.com/guides)
+- [Getting started](https://stelardigital.com/guides/claude-code-setup)
+- [Terms of service](https://stelardigital.com/terms)
+- [Privacy policy](https://stelardigital.com/privacy)
+- [GitHub](https://github.com/StelarDigital)
+
+## API Evangelist rating
+
+**Kin Score 41.3** — developing · rubric 0.28.0 · scored 2026-11-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 65.0 |
+| Contract quality | 46.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 27.9 |
+| Access clarity | 40.0 |
+
+**Agent readiness 33.0** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/stelardigital-com/](https://apis.io/providers/stelardigital-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Stelar Digital: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/stelardigital-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
